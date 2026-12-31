@@ -1,5 +1,5 @@
 # mod-loader-for-fangkuai-jiyuan
-press ctrl+shift+i and paste the code in code.js
+press ctrl+shift+i and paste the code in code.js or cheat.js
 1. 程式內容：你做了什麼？用了哪些主要的功能？
 我製作了一個名為 Origin Legend Mod Workbench（原點傳說模組工作台） 的遊戲模組工具，使用 JavaScript 編寫，並透過瀏覽器的 DevTools Console 安裝到遊戲中。
 
